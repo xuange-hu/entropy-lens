@@ -1,0 +1,2 @@
+[console_scripts]
+entropy-lens = entropy_lens.__main__:main

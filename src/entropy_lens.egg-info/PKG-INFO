@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: entropy-lens
+Version: 0.1.0
+Summary: Byte-level Shannon entropy lens with a self-contained HTML heatmap
+License: MIT
+Requires-Python: >=3.10
+License-File: LICENSE
+Dynamic: license-file

@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "Byte-level Shannon entropy lens with a self-contained HTML heatmap"
 requires-python = ">=3.10"
 dependencies = []
+license = { text = "MIT" }
 
 [project.scripts]
 entropy-lens = "entropy_lens.__main__:main"

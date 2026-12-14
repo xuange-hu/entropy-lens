@@ -4,6 +4,13 @@
 
 零依赖。滑动窗口 Shannon 熵 → 可疑区间（带精确字节偏移）→ 自包含 HTML 热力图（鼠标悬停看每一格的熵值）。
 
+## 安装
+
+```bash
+pip install "git+https://github.com/xuange-hu/entropy-lens.git"
+entropy-lens --help  # 装完直接可用；不想装就用 python -m entropy_lens
+```
+
 ## 3 步跑通
 
 ```bash
