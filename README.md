@@ -22,10 +22,10 @@ python -m entropy_lens analyze /tmp/demo/embedded.bin --format html --output rep
 真实输出（节选）：
 
 ```
-entropy-lens: embedded.bin (2560 bytes, window=256)
-high-entropy windows: 4/10
-  suspicious [0x00000100..0x00000500] peak=8.000 across 4 window(s)
-note: 1 suspicious region(s): high entropy means encrypted/compressed ... not proof of malice
+entropy-lens: embedded.bin (2784 bytes, window=256)
+high-entropy windows: 4/11
+  suspicious [0x00000300..0x00000700] peak=8.000 bits/byte across 4 window(s)
+note: 1 suspicious region(s): high entropy means encrypted/compressed payload or high-cardinality data, not proof of malice
 ```
 
 ## 为什么不一样
@@ -41,7 +41,7 @@ note: 1 suspicious region(s): high entropy means encrypted/compressed ... not pr
 ## 验证
 
 ```bash
-PYTHONPATH=src python -m pytest -q -o addopts=
+PYTHONPATH=src python -m pytest -q
 ```
 
 ## 扩展方向

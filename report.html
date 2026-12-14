@@ -1,0 +1,23 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>entropy-lens · embedded.bin</title>
+<style>
+ body{font-family:ui-sans-serif,system-ui,'Segoe UI',sans-serif;background:#0d1117;color:#e6edf3;margin:32px}
+ h1{font-size:20px} .meta{color:#8b949e;font-size:13px;margin-bottom:20px}
+ .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(10px,1fr));gap:2px;max-width:1000px}
+ .cell{height:10px;border-radius:2px} .cell:hover{outline:2px solid #fff;z-index:2}
+ .legend span{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+ .legend{font-size:13px;margin:20px 0} footer{font-size:12px;color:#8b949e;margin-top:28px}
+</style>
+<h1>entropy-lens · embedded.bin</h1>
+<div class="meta">2784 bytes · window 256 · 4/11 high-entropy windows · hover a cell for exact offset</div>
+<div class="grid"><div class="cell" style="background:#38b2ac" title="offset 0x00000000 | entropy 4.428 | medium"></div><div class="cell" style="background:#38b2ac" title="offset 0x00000100 | entropy 4.457 | medium"></div><div class="cell" style="background:#38b2ac" title="offset 0x00000200 | entropy 4.432 | medium"></div><div class="cell" style="background:#dd6b20" title="offset 0x00000300 | entropy 6.710 | high"></div><div class="cell" style="background:#c53030" title="offset 0x00000400 | entropy 8.000 | critical"></div><div class="cell" style="background:#c53030" title="offset 0x00000500 | entropy 8.000 | critical"></div><div class="cell" style="background:#c53030" title="offset 0x00000600 | entropy 8.000 | critical"></div><div class="cell" style="background:#38b2ac" title="offset 0x00000700 | entropy 6.342 | medium"></div><div class="cell" style="background:#38b2ac" title="offset 0x00000800 | entropy 4.428 | medium"></div><div class="cell" style="background:#38b2ac" title="offset 0x00000900 | entropy 4.442 | medium"></div><div class="cell" style="background:#38b2ac" title="offset 0x00000a00 | entropy 4.450 | medium"></div></div>
+<div class="legend">
+ <span style="background:#2b6cb0"></span>low &lt;4.0
+ <span style="background:#38b2ac"></span>medium
+ <span style="background:#dd6b20"></span>high &ge;6.5
+ <span style="background:#c53030"></span>critical &ge;7.5 bits/byte
+</div>
+<h3>Suspicious regions</h3><ul><li>[0x00000300..0x00000700] peak 8.000 across 4 window(s)</li></ul>
+<h3>Notes</h3><ul><li>1 suspicious region(s): high entropy means encrypted/compressed payload or high-cardinality data, not proof of malice</li></ul>
+<footer>Every colour maps to a byte offset and a Shannon value in bits/byte — verified, not trusted.</footer>
