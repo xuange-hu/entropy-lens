@@ -1,4 +1,5 @@
 # entropy-lens
+[![ci](https://github.com/xuange-hu/entropy-lens/actions/workflows/ci.yml/badge.svg)](https://github.com/xuange-hu/entropy-lens/actions/workflows/ci.yml)
 
 **一眼看穿文件里的加密载荷 / 压缩块 / 高熵隐藏数据。**
 
