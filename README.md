@@ -49,3 +49,20 @@ PYTHONPATH=src python -m pytest -q
 - 增加 gzip/zstd 魔数识别，把"压缩"与"加密"分开标注
 - 支持 stdin 流式分析（大文件不落盘）
 - 与 secgraph 打通：把高熵区间作为 evidence 节点送入证据图谱
+
+## 同一支舰队
+
+这九个工具共用一套写法：零依赖、确定性、每条结论都带能自己复核的位置（偏移 / 行号 / 指针）。
+它们各管一件事，也可以串起来用——报告都是 JSON，喂给下一步不需要适配层。
+
+- [entropy-lens](https://github.com/xuange-hu/entropy-lens) — 字节级香农熵 + HTML 热力图（就是本仓库）
+- [jwt-forensics](https://github.com/xuange-hu/jwt-forensics) — JWT 结构取证
+- [constant-time-audit](https://github.com/xuange-hu/constant-time-audit) — 时序侧信道候选点
+- [canary-config-diff](https://github.com/xuange-hu/canary-config-diff) — 配置漂移只报改变行为的差异
+- [blast-radius](https://github.com/xuange-hu/blast-radius) — 凭据泄露的可达范围
+- [attest-chain](https://github.com/xuange-hu/attest-chain) — 声明与产物一致性
+- [policy-ce-engine](https://github.com/xuange-hu/policy-ce-engine) — agent 工具调用的序列策略
+- [prompt-inject-lint](https://github.com/xuange-hu/prompt-inject-lint) — prompt 注入模式静态检查
+- [sbom-poison-diff](https://github.com/xuange-hu/sbom-poison-diff) — SBOM 投毒信号对比
+
+要一次性把仓库里所有配置类问题扫成一份 SARIF（含跨引擎互证），用 [seclint](https://github.com/xuange-hu/seclint)。
