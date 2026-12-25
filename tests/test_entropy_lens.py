@@ -85,3 +85,7 @@ def test_json_shape_stable():
     d = json.loads(json.dumps(report.as_dict()))
     assert set(d) >= {"path", "size", "window", "high_windows", "windows",
                       "suspicious_ranges", "notes"}
+
+def test_missing_or_invalid_input_exits_two(tmp_path):
+    from entropy_lens.__main__ import main
+    assert main(['analyze', str(tmp_path / 'missing-input')]) == 2

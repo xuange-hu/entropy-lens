@@ -111,9 +111,13 @@ def main(argv: list[str] | None = None) -> int:
 
     reports = []
     for path in paths:
-        with open(path, "rb") as fh:
-            data = fh.read()
-        reports.append(analyze(data, path=os.path.basename(path), window=args.window))
+        try:
+            with open(path, "rb") as fh:
+                data = fh.read()
+            reports.append(analyze(data, path=os.path.basename(path), window=args.window))
+        except (OSError, ValueError) as exc:
+            print(f"entropy-lens: error: {exc}", file=sys.stderr)
+            return 2
 
     if len(reports) == 1:
         report = reports[0]
